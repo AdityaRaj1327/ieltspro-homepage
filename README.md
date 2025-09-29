@@ -1,27 +1,26 @@
-<<<<<<< HEAD
 # IELTSPro - Home Page
 
-A responsive home page for a fictional IELTS Institute built with React and Tailwind CSS.
+A responsive and modern home page for a fictional IELTS Institute built using **React JS** and **Tailwind CSS**.
 
-## Setup
-1. Clone the repository or extract the zip
-   ```bash
-   cd ieltspro-homepage
-   ```
-2. Install dependencies
-   ```bash
-   npm install
-   ```
-3. Start the development server
-   ```bash
-   npm run dev
-   ```
+## Features
 
-## Design Choices
-- **Tailwind CSS** for rapid modern UI styling.
-- **Responsive Layout** with grid and flex to ensure mobile and desktop compatibility.
-- **Minimalist Color Palette** (blue, white, gray) for a professional educational brand feel.
-- **Component-Based Design** for clarity and reusability.
-=======
-# ieltspro-homepage
->>>>>>> 05a44ee3bc9181ff07a6f9cdc4d1025966f33da1
+- **Responsive Design**: Works perfectly on mobile, tablet, and desktop.
+- **Modern UI**: Clean and professional layout with smooth interactions.
+- **Components**:
+  - Navbar with logo and menu links
+  - Hero section with headline, sub-text, button, and image
+  - Feature cards (Speaking Practice, Mock Tests, AI Band Score, Expert Trainers)
+  - Student testimonials
+  - Footer with contact info and quick links
+- **Mobile Menu**: Hamburger menu opens a dropdown on small screens.
+
+## Tech Stack
+
+- **React JS** – Frontend library
+- **Tailwind CSS** – Styling and responsiveness
+- **Vite** – Development server and build tool.
+  
+## Setup Instructions
+
+1. Clone the repository:
+git clone https://github.com/AdityaRaj1327/ieltspro-homepage.git
